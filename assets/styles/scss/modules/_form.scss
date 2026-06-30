@@ -1,0 +1,351 @@
+@use "sass:color";
+@use '../global/settings' as global;
+
+
+.form-box {
+    border: 1px solid global.$medium-gray;
+    border-radius: 3px;
+    background-color: global.$light-gray;
+}
+  
+.form-box .progress-form {
+    padding: 1em;
+}
+  
+.form-box form {
+    width: 100%;
+    padding: 3em 1em;
+    background-color: global.$white;
+}
+  
+.progress-form ul.progress-steps {
+    gap: 2em;
+    display: flex;
+    margin-left: 0;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+  
+.progress-form ul.progress-steps li {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+}
+  
+.progress-form ul.progress-steps li > span {
+    position: relative;
+    width: 40px;
+    height: 40px;
+    font-size: smaller;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 0.5em;
+    border-radius: 50%;
+    background-color: global.$secondary;
+    z-index: 1;
+}
+  
+.progress-form ul.progress-steps li.active > span {
+    color: global.$light;
+    background-color: global.$primary;
+    border: 2px solid global.$light;
+    z-index: 1;
+}
+  
+.progress-form ul.progress-steps li p span {
+    font-size: smaller;
+    color: transparent;
+    display: none;
+}
+  
+.progress-form ul li p {
+    position: absolute;
+    top: -2em;
+    font-size: 12px;
+}
+  
+form > div {
+    max-width: 400px;
+    margin: 0 auto;
+}
+  
+form > div p {
+    color: global.$secondary;
+    margin-bottom: 2em;
+}
+  
+form > div > div:not(.checkbox) {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1em;
+}
+  
+form :where(input,select) {
+    height: 40px;
+    padding: 0 1em;
+    border-radius: 3px;
+    outline-color: global.$secondary;
+    border: 1px solid global.$light-gray;
+    background-color: transparent;
+}
+  
+form label {
+    font-size: smaller;
+}
+  
+form .grouping {
+    display: flex;
+}
+  
+form .grouping input {
+    max-width: 70px;
+    text-align: center;
+    margin-right: 1em;
+}
+  
+form .checkbox input {
+    height: auto;
+}
+  
+form > div:not(.btn-group) {
+    display: none;
+    -webkit-animation: fadeIn .6s cubic-bezier(0.39, 0.575, 0.565, 1) both;
+    animation: fadeIn .6s cubic-bezier(0.39, 0.575, 0.565, 1) both;
+}
+  
+@keyframes fadeIn {
+    0% {
+      opacity: 0;
+      -webkit-transform: translateY(10%);
+      transform: translateY(10%);
+    }
+    100% {
+      opacity: 1;
+      -webkit-transform: translateY(0);
+      transform: translateY(0);
+    }
+}
+  
+.submission-success {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 5em;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+  
+.submission-success .bg-svg {
+    width: 150px;
+    height: 150px;
+    margin: 2.5em;
+    background: url("../../images/scroll/ic2.svg") no-repeat;
+    background-size: cover;
+    justify-self: center;
+}
+  
+ .submission-success {
+    display: none; /* Initial state */
+    padding: 20px;
+}
+  
+.submission-success h2 {
+    color: #28a745; /* Green for success */
+    margin-bottom: 10px;
+}
+  
+.submission-success p.lead {
+    font-size: 1.2em;
+    color: #333;
+}
+  
+/* Ensure the grid adjusts when form hides */
+.grid-x > .cell {
+    transition: display 0.3s ease; /* Optional smooth transition */
+}
+  
+form > div.active {
+    display: block;
+}
+  
+form > div .bg-svg {
+    width: 60px;
+    height: 60px;
+}
+  
+form > .form-one .bg-svg {
+    background: url("../../images/scroll/ic2.svg") no-repeat;
+    background-size: cover;
+}
+  
+form > .form-two .bg-svg {
+    background: url("../../images/scroll/ic2.svg") no-repeat;
+    background-size: cover;
+}
+  
+form > .form-three .bg-svg {
+    background: url("../../images/scroll/ic2.svg");
+    background-size: cover;
+}
+  
+form > .form-four .bg-svg {
+    background: url("../../images/scroll/ic2.svg");
+    background-size: cover;
+}
+  
+.form-four.active ~ .btn-group .btn-submit {
+    display: inline-block;
+}
+  
+.btn-group .btn-submit, .form-four.active ~ .btn-group .btn-next {
+    display: none;
+}
+  
+.mortgage-type > fieldset {
+    display: flex;
+    flex-direction: column
+}
+  
+.mortgage-type input[type=radio] {
+    border: 0;
+    clip: rect(0, 0, 0, 0);
+    height: 1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute !important;
+    white-space: nowrap;
+    width: 1px;
+    flex-direction: column;
+}
+  
+.mortgage-type input[type=radio] + label {
+    background: global.$light-gray;
+    color: global.$primary;
+    padding: 1.5em 0;
+    margin: 2em 0;
+    width: 160px;
+    height: 145px;
+    border-radius: 3px;
+    border: 1px solid global.$secondary;
+}
+  
+.mortgage-type input[type=radio]:checked + label {
+    background: global.$primary;
+    color: global.$light-gray;
+}
+  
+.mortgage-type input[type=radio]:hover + label {
+    background: global.$light-gray;
+    color: #000;
+}
+  
+.mortgage-type input[type=radio]:focus + label {
+    background: global.$light-gray;
+    color: #000;
+}
+  
+.mortgage-type input[type=radio]:checked:hover + label {
+    background: global.$primary;
+    color: global.$light-gray;
+}
+  
+.mortgage-type input[type=radio]:checked:focus + label {
+    background: global.$primary;
+    color: global.$light-gray;
+}
+  
+.radio-column {
+    float: left;
+    width: 50%;
+}
+  
+.radio-row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+  
+.form-box table, .form-box th, .form-box td {
+    border: 1px solid #ccc;
+    text-align: left;
+    vertical-align: top;
+}
+  
+.is-invalid {
+    border-color: global.$warning !important;
+}
+  
+.form-error {
+    display: none;
+    color: global.$warning;
+    font-size: 0.65rem;
+}
+  
+.is-invalid ~ .form-error {
+    display: block;
+}
+  
+.is-invalid-label {
+    color: global.$warning;
+}
+  
+.alert.callout {
+    background-color: #fce6e2;
+    color: global.$warning;
+}
+  
+.form-four table.unstriped td {
+    font-size: 0.75rem; /* Even smaller on mobile */
+}
+  
+/* Optional: Style the first column (labels) differently if desired */
+.form-four table.unstriped td:first-child {
+    font-weight: bold; /* Make labels stand out */
+}
+
+  
+@media screen and (min-width: 640px){
+    .progress-form ul.progress-steps {
+      flex-direction: column;
+      gap: 2em;
+
+}
+  
+    .progress-form ul.progress-steps li:not(:last-child)::before {
+      content: '';
+      position: absolute;
+      left: 20px;
+      right: 30px;
+      width: 2px;
+      background-color: global.$secondary;
+    }
+  
+    .progress-form ul li p {
+      position: relative;
+      top: auto;
+      font-size: inherit;
+    }
+  
+    .progress-form ul.progress-steps li p span {
+      display: block;
+    }
+  
+    .form-box form {
+      padding: 3em;
+    }
+  
+    .radio-row {
+      display: flex;
+      flex-direction: row;
+    }
+  
+    /* Target all text within the summary table */
+    .form-four table.unstriped td {
+      font-size: 0.85rem; /* Adjust this value to make text smaller (default is usually 1rem) */
+      line-height: 1.2; /* Optional: Adjust line height for better readability */
+    }
+  
+  }

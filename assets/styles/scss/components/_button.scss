@@ -1,0 +1,19 @@
+@use "sass:color";
+@use '../global/settings' as global;
+
+.hero-button {
+    padding: 0.75em 2.5em;
+    border-radius: 50px;
+    font-size: 1rem;
+    margin-bottom: 0;
+    font-weight: 700;
+    color: white;
+}
+
+
+.color-white,
+.color-white a,
+.color-white a:hover,
+.color-white a:active {
+  color: global.$white;
+}

@@ -1,0 +1,27 @@
+@use '../global/settings' as global;
+
+.footer {
+	clear: both;
+	margin-top: 2em;
+	background: global.$primary;
+	color: white;
+}
+
+.text-small {
+	font-size: global.$small-font-size;
+}
+
+.footer-item .footer-link {
+	color: global.$light;
+	font-family: global.$heading-font-family;
+	margin-bottom: 0;
+}
+
+.footer-link {
+	color: global.$light;
+	margin-bottom: 0;
+	&:hover {
+		color: global.$secondary;
+		margin-bottom: 0;
+	}
+}
