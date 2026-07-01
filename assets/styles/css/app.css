@@ -3974,8 +3974,8 @@ ol.numbered-large li:before {
 }
 
 .bg-hero {
-  background-image: url("../../images/uploads/hero-1.jpg"); /* Fallback */
-  background-image: url("../../images/uploads/hero-1.webp");
+  background-image: url("../../images/uploads/hero-2.jpg"); /* Fallback */
+  background-image: url("../../images/uploads/hero-2.webp");
   background-repeat: no-repeat;
   background-size: cover;
   background-position: bottom left;
